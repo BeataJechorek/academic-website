@@ -72,6 +72,13 @@
   .award-icon{color:var(--gold);font-size:1.3rem;flex-shrink:0}
   .award-text{font-size:.93rem;line-height:1.7}
 
+  .conf-list{margin-top:4px}
+  .conf-item{padding:12px 0 12px 18px;border-bottom:1px solid var(--border);position:relative;font-size:.9rem;line-height:1.65}
+  .conf-item:last-child{border-bottom:none}
+  .conf-item::before{content:'';position:absolute;left:0;top:20px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+  .conf-venue{color:var(--navy)}
+  .conf-det{font-family:Arial,sans-serif;font-size:.8rem;color:var(--text-light);font-style:italic;margin-top:2px}
+
   .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
   @media(max-width:700px){.two-col{grid-template-columns:1fr}}
 
@@ -107,7 +114,7 @@
       <button class="nav-tab" onclick="showTab('education',2)">Education</button>
       <button class="nav-tab" onclick="showTab('research',3)">Research</button>
       <button class="nav-tab" onclick="showTab('publications',4)">Publications</button>
-      <button class="nav-tab" onclick="showTab('keynotes',5)">Keynotes</button>
+      <button class="nav-tab" onclick="showTab('keynotes',5)">Keynotes / Conferences</button>
       <button class="nav-tab" onclick="showTab('expert',6)">Expert Opinions</button>
       <button class="nav-tab" onclick="showTab('awards',7)">Awards</button>
       <button class="nav-tab" onclick="showTab('courses',8)">Courses</button>
@@ -361,7 +368,7 @@
 
   <!-- KEYNOTES -->
   <div class="section" id="tab-keynotes">
-    <h2 class="sec-title">Keynote Presentations</h2>
+    <h2 class="sec-title">Keynotes &amp; Conference Presentations</h2>
     <div class="card">
       <div class="year">April 2025 · EFNI, Warsaw <span class="badge-new">2025</span></div>
       <div class="title">Panelist — "Qualifications and Skills in the Face of Technological Transformation"</div>
@@ -392,10 +399,34 @@
       <div class="title">"Human Capital and Connectivity for the Polish Digital Economy"</div>
       <div class="meta">OECD 2022 Economic Survey of Poland presentation, February 28, 2023</div>
     </div>
-    <h3 class="sub-title">Selected Conference Presentations</h3>
-    <p style="font-size:.87rem;color:var(--text-light);line-height:2.1">
-      58ème Congrès AIELF, Valladolid (2013) · ICABE, New York (2013) · 25th EAEPE, Paris (2013) · EspaNet Poland, Poznań (2014) · 26th EAEPE, Nicosia (2014) · 8th ICAE, Toruń (2015) · 60ème Congrès AIELF, Poznań (2017) · 2nd ICFEP, Poznań (2018) · Vth International Asian Congress, Toruń (2018) · 30th EAEPE, Nice (2018) · XII UEP-UAM Debate (2018) · 31st EAEPE, Warsaw (2019) · X Congress of Polish Economists, Warsaw (2019) · 4th ICFEP, Poznań (2020) · 33rd EAEPE, online (2021) · 34th EAEPE, Naples (2022) · 35th EAEPE, Leeds, UK (2023) · 36th EAEPE, Bilbao, Spain (2024)
-    </p>
+    <h3 class="sub-title">Selected International Conference Presentations</h3>
+    <div class="conf-list">
+      <div class="conf-item"><div class="conf-venue">58e Congrès de l’Association Internationale des Économistes de Langue Française, Valladolid, Spain, 2013</div></div>
+      <div class="conf-item"><div class="conf-venue">International Conference on Applied Business and Economics, New York, United States, 2013</div><div class="conf-det">Presentation: Institutional Unemployment in Poland – Does it Exist?</div></div>
+      <div class="conf-item"><div class="conf-venue">25th Annual European Association for Evolutionary Political Economy Conference, Paris, France, 2013</div><div class="conf-det">Presentation: Unemployment as a Result of the Institutional Structure of the Labor Market</div></div>
+      <div class="conf-item"><div class="conf-venue">International Conference EspaNet Poland, Poznań, Poland, 2014</div><div class="conf-det">Presentation: Minimum Wage Policy in an Era of Crisis: Debating Wage Policy Coordination in Europe</div></div>
+      <div class="conf-item"><div class="conf-venue">26th Annual European Association for Evolutionary Political Economy Conference, Nicosia, Cyprus, 2014</div><div class="conf-det">Presentation: Institutional Diversity of Regional Labor Markets in Poland</div></div>
+      <div class="conf-item"><div class="conf-venue">8th International Conference on Applied Economics, Toruń, Poland, 2015</div></div>
+      <div class="conf-item"><div class="conf-venue">60e Congrès de l’Association Internationale des Économistes de Langue Française, Poznań, Poland, 2017</div><div class="conf-det">Presentation: Problèmes institutionnels du marché du travail en Pologne au cours de la deuxième décennie du 21e siècle</div></div>
+      <div class="conf-item"><div class="conf-venue">2nd International Conference on Finance and Economic Policy, Poznań, Poland, 2018</div><div class="conf-det">Presentation: Institutional Limits to Growth in Labor Utilization. Case of Poland</div></div>
+      <div class="conf-item"><div class="conf-venue">5th International Asian Congress, Toruń, Poland, 2018</div></div>
+      <div class="conf-item"><div class="conf-venue">30th Annual European Association for Evolutionary Political Economy Conference, Nice, France, 2018</div><div class="conf-det">Presentation: Institutional Limits to Growth in Labor Utilization in CEE Countries</div></div>
+      <div class="conf-item"><div class="conf-venue">XII Academic Debate UEP–UAM: Social Inequalities, Poznań, Poland, 2018</div><div class="conf-det">Panelist</div></div>
+      <div class="conf-item"><div class="conf-venue">31st Annual European Association for Evolutionary Political Economy Conference, Warsaw, Poland, 2019</div><div class="conf-det">Presentation: Financialization and Income Inequalities in Central and Eastern European Countries</div></div>
+      <div class="conf-item"><div class="conf-venue">X Congress of Polish Economists, Warsaw, Poland, 2019</div><div class="conf-det">Panelist</div></div>
+      <div class="conf-item"><div class="conf-venue">Debate of the Institute of Labour and Social Studies, Warsaw, Poland, 2020</div><div class="conf-det">Panelist</div></div>
+      <div class="conf-item"><div class="conf-venue">4th International Conference on Finance and Economic Policy, Poznań, Poland, 2020</div></div>
+      <div class="conf-item"><div class="conf-venue">33rd Annual European Association for Evolutionary Political Economy Conference, online, 2021</div><div class="conf-det">Special session organisation: Labor Market in the Face of the New Economy</div></div>
+      <div class="conf-item"><div class="conf-venue">34th Annual European Association for Evolutionary Political Economy Conference, Naples, Italy, 2022</div><div class="conf-det">Presentation: The Ability to Work from Home: Digital Divide in EU Countries</div></div>
+      <div class="conf-item"><div class="conf-venue">35th Annual European Association for Evolutionary Political Economy Conference, Leeds, UK, 2023</div><div class="conf-det">Presentation: Digitalization: Macroeconomic Consequences for Women and Rural Communities in CEE Countries</div></div>
+      <div class="conf-item"><div class="conf-venue">36th Annual European Association for Evolutionary Political Economy Conference, Bilbao, Spain, 2024</div><div class="conf-det">Presentation: Remote Work in Poland: Socio-Economic Drivers and Preferences</div></div>
+      <div class="conf-item"><div class="conf-venue">International Labour Organization, Brown Bag Lunch Consultation (online), 14 July 2025</div><div class="conf-det">Consultation on Project REWORK: Can Remote Working Make Labor Markets More Inclusive?</div></div>
+      <div class="conf-item"><div class="conf-venue">37th Annual European Association for Evolutionary Political Economy Conference, Athens, Greece, 2025</div><div class="conf-det">Presentation: Conjoint Survey Experiment: Empowering Women Through Remote Work</div></div>
+      <div class="conf-item"><div class="conf-venue">XI Congress of Polish Economists, Poznań, Poland, 2025</div><div class="conf-det">Presentation: How Attractive Is Remote Work to Mothers? Evidence from a Five-Country Pilot Study</div></div>
+      <div class="conf-item"><div class="conf-venue">Women in Business Education, PUEB, Poznań, Poland, 9 March 2026</div><div class="conf-det">Panelist in the session: Global Mobility &amp; Visibility of Women in Academia</div></div>
+      <div class="conf-item"><div class="conf-venue">38th Annual European Association for Evolutionary Political Economy Conference, Lausanne, Switzerland, 2026</div><div class="conf-det">Special session organisation: Gender, Labor, and Technological Changes: Feminist and Heterodox Perspectives on Changing Labor Markets · Presentation: Is Remote Work More Attractive for Women Living in Peripheral Areas? A Survey-Based Experiment in Six EU Countries</div></div>
+      <div class="conf-item"><div class="conf-venue">ASSA 2027 Annual Meeting, American Economic Association, Washington, DC, USA, 3–5 January 2027</div><div class="conf-det">Presentation: Is Remote Work More Attractive for Mothers? A Survey-Based Experiment in Six EU Countries · Session: Global Perspectives on Wages, Amenities, and Women in the Labor Force</div></div>
+    </div>
   </div>
 
   <!-- EXPERT -->
